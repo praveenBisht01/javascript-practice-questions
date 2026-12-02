@@ -1,0 +1,26 @@
+// what is DOM ? what is the difference bw html and dom ?
+
+// => DOM stands for Document Object Model. It is a tree-like object representation of an HTML document created by the browser, which allows JavaScript to access and manipulate the webpage.
+
+
+>> HTML
+
+<body>
+  <h1>Hello</h1>
+  <button>Click Me</button>
+</body>;
+
+
+
+>> DOM
+
+Document
+   │
+   └── html
+       │
+       └── body
+           ├── h1
+           │   └── "Hello"
+           │
+           └── button
+               └── "Click Me"
